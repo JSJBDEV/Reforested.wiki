@@ -27,3 +27,16 @@ where you need:
 * the type the bee can become (or the "mutation")
 * the chance this will occur when a breeding check occurs (approximately every 5000 ticks, assuming a hive has a space, and at least two bees)
 
+## adding centrifuge recipes
+Whilst not technically directly bee related (the centrifuge doesn't actually check if it's bee related, so, go ham) for most intents and purposes centrifuge recipes are related to bees, you can add a new recipe as such (It does not matter when you register the recipe, it checks each tick)
+```java
+CentrifugeRecipes.RECIPES.put(Reforested.FIBROUS_COMB,new ChancePair[]{new ChancePair(Items.STRING,0.9f),new ChancePair(Items.STRING,0.5f),new ChancePair(Reforested.PROPOLIS,0.3f)});
+```
+* the first entry is what you put in the centrifuge
+* the next entry is an array of ChancePairs, which are constructed with an item and the chance to get the item
+
+
+
+
+
+
